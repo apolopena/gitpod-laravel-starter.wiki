@@ -37,7 +37,7 @@ Material Dashboard example using Vue and Bootstrap
 <br />
 
 ## The Dabbler
-_This is the quickest way to start and be able to make changes in your own repository but is not sufficient for building your own projects._
+_This is fast way to start and be able to make changes in your own repository but is not sufficient for building your own project or more than one project since you will be using a fork of `gitpod-laravel-starter` rather than a copy of your own._
 
 Fork the project
 
