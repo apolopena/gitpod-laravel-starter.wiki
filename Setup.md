@@ -10,7 +10,7 @@ There are 3 main ways to use `gitpod-laravel-starter` all of which require a [gi
     - You would like to build one or more  projects in your own repository using `gitpod-laravel-starter` as the starting point.
 
 ## The Curious
-_This is the quickest way to start but also the most limited._
+_This is the quickest way to start but also the most limited as you will not be able to make any changes._
 
 <br />
 
