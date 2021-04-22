@@ -24,15 +24,15 @@ _This is the quickest way to start but also the most limited as you will not be 
 
 [![Try it out on on Gitpod.io](https://gitpod.io/button/open-in-gitpod.svg)](http://gitpod.io/#EXAMPLE=2/https://github.com/apolopena/gitpod-laravel-starter) (without phpMyadmin)
 
-[![Try it out on on Gitpod.io](https://gitpod.io/button/open-in-gitpod.svg)](http://gitpod.io/#EXAMPLE=1/https://github.com/apolopena/gitpod-laravel-starter) (without phpMyadmin)
+[![Try it out on on Gitpod.io](https://gitpod.io/button/open-in-gitpod.svg)](http://gitpod.io/#EXAMPLE=1/https://github.com/apolopena/gitpod-laravel-starter) (with phpMyadmin)
 <br />
 <br />
 
 Material Dashboard example using Vue and Bootstrap
 
-[![Try it out on on Gitpod.io](https://gitpod.io/button/open-in-gitpod.svg)](http://gitpod.io/#EXAMPLE=10/https://github.com/apolopena/gitpod-laravel-starter) (without phpMyadmin)
-
 [![Try it out on on Gitpod.io](https://gitpod.io/button/open-in-gitpod.svg)](http://gitpod.io/#EXAMPLE=11/https://github.com/apolopena/gitpod-laravel-starter) (without phpMyadmin)
+
+[![Try it out on on Gitpod.io](https://gitpod.io/button/open-in-gitpod.svg)](http://gitpod.io/#EXAMPLE=10/https://github.com/apolopena/gitpod-laravel-starter) (with phpMyadmin)
 <br />
 <br />
 
