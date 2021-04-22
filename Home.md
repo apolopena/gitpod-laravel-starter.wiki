@@ -1,10 +1,15 @@
-# Welcome to the Gitpod Laravel Starter Wiki
-This repository is designed for any type of developer from beginner to professional. Anyone that is looking for a quick and easy setup to develop Laravel projects in the cloud on the [Gitpod](https://www.gitpod.io/) platform. Developing on the cloud has a myriad of benefits including but not exclusive to allowing a developers the freedom to try entire complex technological stacks with a single click. 
+# Gitpod Laravel Starter Wiki
+`gitpod-laravel-starter` is a starting point for [developing in the cloud](https://www.gitpod.io/) with [Laravel](https://laravel.com/) web application framework.
+* Supports Laravel 6, 7, and 8
+* Develop in the cloud on the [Gitpod](https://www.gitpod.io/) platform
+* Preconfigured yet fully customizable [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle)) or [LEMP](https://lemp.io/) stack
+* Full debugging capabilities
+* Preset frontends for [React](https://reactjs.org/), [Vue](https://vuejs.org/), and [Bootstrap](https://getbootstrap.com/).
+* Auth scaffolding can be included with any preset frontend
+
+`gitpod-laravel-starter` is designed for any type of developer from beginners to professionals to hobbyists. Developing in the cloud has many benefits including giving developers the freedom to try entire complex technological stacks with a single click. 
 
 Individuals and entire teams can easily work on anything from rapid prototypes to production projects to educational projects by utilizing an ephemeral approach to development. Ease of mind is achieved from the elimination of clashing, fussing, massaging, and maintaining development environments on your local machine.
-
-`gitpod-laravel-starter` is a cloud based development system that implements an autoconfigured and easily customizable LAMP or LEMP stack with a multitude of out-of-the-box options.
-`gitpod-laravel-starter` supports Laravel 6, 7, and 8. The starter also support plugable frontends: React, Vue, and Bootstrap. Authorization scaffolding  can be included with any of these client solutions.
 
 ***
 ## _Powered 100% by open source_:
