@@ -1,7 +1,7 @@
 # Setting up
 Setup of `gitpod-laravel-starter` depends on what you want to do with it. 
 
-There are 3 main ways to use `gitpod-laravel-starter` all of which require a [gitpod account](https://gitpod.io/).
+There are 3 main ways to use `gitpod-laravel-starter` all of which require a [gitpod account](https://gitpod.io/) and depend on your use-case.
 - [**The Curious**](https://github.com/apolopena/gitpod-laravel-starter/wiki/Setup#the-curious)
     - You just want to see how `gitpod-laravel-starter` works without creating a project of your own. You don't need change, add or push files to a respository.
 - [**The Dabbler**](https://github.com/apolopena/gitpod-laravel-starter/wiki/Setup#the-dabbler)
