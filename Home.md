@@ -1,4 +1,6 @@
-# Gitpod Laravel Starter Wiki
+# Welcome
+If you would like to get started right away take a look at the [setup documentation](https://github.com/apolopena/gitpod-laravel-starter/wiki/Setup).
+
 `gitpod-laravel-starter` is a starting point for [developing in the cloud](https://www.gitpod.io/) with [Laravel](https://laravel.com/) web application framework.
 * Supports Laravel 6, 7, and 8
 * Develop in the cloud on the [Gitpod](https://www.gitpod.io/) platform
@@ -6,6 +8,8 @@
 * Full debugging capabilities
 * Preset frontends for [React](https://reactjs.org/), [Vue](https://vuejs.org/), and [Bootstrap](https://getbootstrap.com/).
 * Auth scaffolding can be included with any preset frontend
+
+If you are wondering how to use have a look at the [setup page](https://github.com/apolopena/gitpod-laravel-starter/wiki/Setup).
 
 `gitpod-laravel-starter` is designed for any type of developer from beginners to professionals to hobbyists. Developing in the cloud has many benefits including giving developers the freedom to try entire complex technological stacks with a single click. 
 
