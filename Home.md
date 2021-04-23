@@ -9,7 +9,7 @@ If you would like to get started right away take a look at the [setup documentat
 * Preset frontends for [React](https://reactjs.org/), [Vue](https://vuejs.org/), and [Bootstrap](https://getbootstrap.com/).
 * Auth scaffolding can be included with any preset frontend
 
-If you are wondering how to use have a look at the [setup page](https://github.com/apolopena/gitpod-laravel-starter/wiki/Setup).
+If you are wondering how to use this project take a look at the [setup page](https://github.com/apolopena/gitpod-laravel-starter/wiki/Setup).
 
 `gitpod-laravel-starter` is designed for any type of developer from beginners to professionals to hobbyists. Developing in the cloud has many benefits including giving developers the freedom to try entire complex technological stacks with a single click. 
 
