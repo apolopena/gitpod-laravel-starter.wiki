@@ -9,7 +9,7 @@ The `hot-reload` cli tool comes with its own help system, simply run `hot-reload
 The quickest way to get started is run this one-liner:
 * `hot-reload setup && hot-reload start`
 
-A preview browser will open on port `3005`, this is a webpack server that proxies requests to your development server.
+A preview browser will open on port `3005`, this is a webpack server that proxies requests to and from your development server.
 
 Now to test it, just change some content in `resources/views.welcome.blade.php` or wherever and your changes will show up automatically in the preview browser.
 
