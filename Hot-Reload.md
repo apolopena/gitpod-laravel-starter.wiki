@@ -13,7 +13,7 @@ A preview browser will open on port `3005`, this is a webpack server that proxie
 
 Now to test it, just change some content in `resources/views.welcome.blade.php` or wherever and your changes will show up automatically in the preview browser.
 
-Once you push all the new files to your repository, hot reload will not need to be setup again. You should still use the other `hot-reload` commands to start, stop, and refresh the hot reload as needed.
+Once you push all the new files to your repository, hot reload will not need to be setup again. You should still use the other `hot-reload` commands to start, stop, and refresh the hot reload server as needed.
 
 
 
