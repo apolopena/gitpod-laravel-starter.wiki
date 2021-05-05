@@ -8,4 +8,4 @@
 
 [Typescript](https://github.com/apolopena/gitpod-laravel-starter/wiki/Typescript)
 
-[Debugging Javascript](https://github.com/apolopena/gitpod-laravel-starter/wiki/Debugging-Javascript)
+[Debugging JavaScript](https://github.com/apolopena/gitpod-laravel-starter/wiki/Debugging-JavaScript)
