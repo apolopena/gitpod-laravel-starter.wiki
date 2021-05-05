@@ -46,5 +46,5 @@ The first parameter of the `sourceMaps` method is a boolean value determining of
    - Click on `webpack://` in the dropdown on the left
    - Click on the `.` folder in the dropdown on the left
    - This file system should now look familiar, find your code and click on it. In this example the React code for our `AnswerForm` that we want to debug is in `resources/js/components/answer-form/index.js`
-   - You can now set a breakpoint by clicking in the gutter just to the left of the line number in your JavaScript file. When your code is executed either by clicking something or refreshing the browser your breakpoint will be hit and code execution will stop allowing you to debug your runtime issue.
+3. You can now set a breakpoint by clicking in the gutter just to the left of the line number in your JavaScript file. When your code is executed either by clicking something or refreshing the browser your breakpoint will be hit and code execution will stop allowing you to debug your runtime issue.
 
