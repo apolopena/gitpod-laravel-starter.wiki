@@ -22,7 +22,7 @@ It is possible to use the [Chrome DevTools](https://developer.chrome.com/docs/de
 Laravel uses [Mix](https://github.com/JeffreyWay/laravel-mix) which is essentially a [Webpack](https://webpack.js.org/) wrapper and API that transforms your Javascript code into something the browser can use. Follow the steps below to debug your client-side JavaScript (such as a React  or Vue component) in the browser using the Chrome DevTools debugger.
 
 1. Enable a human readable `sourceMap` for `Mix`
-   - By default your `webpack.mix.js` file is set up to not use source maps so you must enable them. A source map is a way to map a combined/minified file back to an unbuilt state. We must use source maps so that we can read and understand the javascript code we are debugging since initially our JavaScript code is transformed by Mix into machine friendly code, which is something we cannot read or understand well.
+   - By default your `webpack.mix.js` file is set up to not use source maps so you must enable them. A source map is a way to map a combined/minified file back to an unbuilt state. We must use source maps so that we can read and understand the javascript code we are debugging. Initially our JavaScript code is transformed by Mix into machine friendly code, which is something we cannot read or understand well.
    - There are many types of source maps we can [use](https://webpack.js.org/configuration/devtool/). We need to use high quality source maps that are human readable so we will tell Mix to tell Webpack to use the `source-map` source map which is high quality, production worthy and has the slowest build and rebuild times but allows us to view our code in its original form.
    - In your `webpack.mix.js` [call the `sourceMaps`](https://laravel.com/docs/8.x/mix#style-of-source-mapping) method and specify the style of source map you would like to use. Chain the `sourceMaps` method to the end of the existing method chain, for example:
 ```js
@@ -37,14 +37,14 @@ mix.js('resources/js/app.js', 'public/js')
     .sass('resources/sass/app.scss', 'public/css')
     .sourceMaps(false, 'source-map');
 ```
-The first parameter of the `sourceMaps` method is a boolean value determining of the source map will be used for production or not. In out case we do not need production ready course maps so we pass in `false`. The second parameter of the `sourceMaps` method is the type of source map to use. See this [devtool chart](https://webpack.js.org/configuration/devtool/) for all the types of source maps you can get.
+The first parameter of the `sourceMaps` method is a boolean value that determines if the source map will be used for production or not. In our case we do not need production ready source maps so we pass in `false`. The second parameter of the `sourceMaps` method is the type of source map to use. See this [devtool chart](https://webpack.js.org/configuration/devtool/) for all the types of source maps available.
 
-2. Now that you have source maps enabled you just need to find your code in the sources panel of Chrome Dev Tools. The location of you javascript will vary depending on where the browser is running but in general you can use the below steps to find your code and set a break point where you need it. Pay attention to the url of your project workspace which will be something like `aqua-swordfish-7uzsj65p.ws-us03.gitpod.io`
-   - Right click in the browser, choose Inspect
-   - Change the top tab to Sources
-   - Gitpod runs in an iframe so choose `Top` from the dropdown menu on the left and begin drilling in to find the JavaScript code you want to debug.
+2. Now that you have source maps enabled you just need to find your code in the sources panel of Chrome Dev Tools. The location of you javascript will vary depending on where the browser is running but in general you can use the below steps to find your code and set a breakpoint where you need it. Pay attention to the URL of your project workspace which will be something like `aqua-swordfish-7uzsj65p.ws-us03.gitpod.io`
+   - Right click in the browser, choose 'Inspect'
+   - Change the top tab to 'Sources'
+   - Gitpod runs in an iframe so choose 'Top' from the dropdown menu on the left and begin drilling in to find the JavaScript code you want to debug.
    - Click on `webpack://` in the dropdown on the left
    - Click on the `.` folder in the dropdown on the left
-   - This file system should now look familiar, find your code and click on it. In this example the React code for our `AnswerForm` that we want to debug is in `resources/js/components/answer-form/index.js`
-3. You can now set a breakpoint by clicking in the gutter just to the left of the line number in your JavaScript file. When your code is executed either by clicking something or refreshing the browser your breakpoint will be hit and code execution will stop allowing you to debug your runtime issue.
+   - This file system should now look familiar. Find your code and click on it. In this example the React code for the `AnswerForm` that we want to debug is in `resources/js/components/answer-form/index.js`
+3. You can now set a breakpoint by clicking in the gutter just to the left of the line number in your JavaScript file. When your code is executed either by clicking something or refreshing the browser your breakpoint will be hit and code execution will pause, allowing you to debug your runtime issue.
 
