@@ -15,13 +15,13 @@ For those of you that have not set up Typescript in a Laravel project, an exampl
 4. Rename the entry point for your application to use Typescript by changing its file extention from `.js` to `.tsx`.
     -  Rename `resources/js/app.js` to `resources/js/app.tsx`
 4. Configure webpack to compile from `.tsx` rather than `.js` 
-    - Edit `webpack.mix.js` by changing `mix.js('resources/js/app.js', 'public/js')` to `mix.ts('resources/js/app.jsx', 'public/js')`
+    - Edit `webpack.mix.js` by changing `mix.js('resources/js/app.js', 'public/js')` to `mix.ts('resources/js/app.tsx', 'public/js')`
 
 You have successfully setup Typescript for React 🚀. 
 
-You can now incrementally migrate your project to Typescript. Just rename the react files you add types to from `.js` to `.jsx`.
+You can now incrementally migrate your project to Typescript. Just rename the react files you add types to from `.jsx` or `.js` to `.tsx` or from `.js` to `.ts` for javascript files that do not contain jsx tags.
 
-For example `resources/js/components.App.js` is the main component for your application, while this file does really need any types in it right now, it can be safely renamed to `resources/js/components.App.jsx`.
+For example `resources/js/components.App.js` is the main component for your application, while this file does really need any types in it right now, it can be safely renamed to `resources/js/components.App.tsx`.
 
 ## Reference
 There are great [cheatsheets](https://github.com/typescript-cheatsheets/react#reacttypescript-cheatsheets) for implementing Typescript in React such as the [basic cheatsheet](https://github.com/typescript-cheatsheets/react/blob/main/README.md#import-react), [migrating cheatsheet](https://react-typescript-cheatsheet.netlify.app/docs/migration/intro/), and [advanced cheatsheet](https://react-typescript-cheatsheet.netlify.app/docs/advanced/intro/).
